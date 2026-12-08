@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#78c7a0">
+  <title>Bangka Belitung Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="logo">🌴</span><div><strong>BANGKA BELITUNG LIFE</strong><small>Tempat bertemu dan bermain bersama</small></div></div>
+      <div class="online"><i></i><span id="onlineCount">Menghubungkan...</span></div>
+    </header>
+    <section class="game-wrap">
+      <div class="world-label"><span>🏡 DESA CERIA</span><span id="connection">Menghubungkan server…</span></div>
+      <canvas id="game" width="1200" height="800" aria-label="Dunia game Bangka Belitung Life"></canvas>
+      <div class="hint">PC: WASD / tombol panah untuk bergerak · HP: gunakan tombol arah</div>
+      <div class="mobile-pad" aria-label="Kontrol gerakan">
+        <button data-dir="up" class="up">▲</button>
+        <button data-dir="left" class="left">◀</button>
+        <button data-dir="down" class="down">▼</button>
+        <button data-dir="right" class="right">▶</button>
+      </div>
+    </section>
+    <aside class="chat-panel">
+      <div class="chat-title">💬 Obrolan desa <span>Pesan semua pemain</span></div>
+      <div id="messages" class="messages"><div class="system-msg">Selamat datang! Sapa pemain lain di sini.</div></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" maxlength="180" placeholder="Tulis pesan..." autocomplete="off">
+        <button type="submit" aria-label="Kirim pesan">Kirim</button>
+      </form>
+    </aside>
+    <footer>Versi awal 0.1 · Bangka Belitung Life</footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
